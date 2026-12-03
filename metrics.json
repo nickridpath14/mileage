@@ -1,7 +1,7 @@
 {
   "all_time": 1271.3,
   "ytd": 923.6,
-  "trailing7": 3.2,
+  "trailing7": 0.0,
   "monthly": {
     "1": 100.7,
     "2": 109.5,
@@ -18,5 +18,5 @@
   },
   "year": 2026,
   "current_month": 12,
-  "generated": "2026-12-02 09:53 UTC"
+  "generated": "2026-12-03 14:15 UTC"
 }
